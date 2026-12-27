@@ -4,6 +4,8 @@
 
 ---
 
+<a href="https://coderlegion.com/user/ebele-4a-reason?ref=6937&amp;utm_source=codercard&amp;utm_medium=embed"><img src="https://coderlegion.com/codercard/ebele-4a-reason.svg" alt="CoderCard for @ebele-4a-reason"></a>
+
 ## 👨‍💻 About Me
 
 I'm a developer interested in creating useful software, exploring new technologies, and continuously improving my technical skills.
